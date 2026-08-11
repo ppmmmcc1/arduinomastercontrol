@@ -1,0 +1,2 @@
+# The only dependency. The launcher installs this for you on first run.
+pyserial>=3.5
